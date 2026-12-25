@@ -1,8 +1,6 @@
-# Privacy policy
+# Lexihop privacy policy
 
-Fill in before publishing: **[DEVELOPER NAME]**, **[CONTACT EMAIL]**, **[DATE]**.
-
-**Lexihop** is a word-chain game made by **[DEVELOPER NAME]**. Effective **[DATE]**.
+Lexihop is a word-chain game made by **Rivery**. Effective 24 December 2026.
 
 ## What we collect
 
@@ -28,6 +26,8 @@ A result picture is shared only when you choose to share it, with the app you pi
 
 Lexihop is meant for players aged 13 and over and is not directed at children. It collects no data from anyone.
 
-## Contact
+## Changes and contact
 
-**[CONTACT EMAIL]**
+Changes to this policy are published on this page. Questions: <rivery123331@gmail.com>
+
+[Back](index.html)
