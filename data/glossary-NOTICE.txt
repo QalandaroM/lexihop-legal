@@ -1,0 +1,89 @@
+LEXIHOP DEFINITIONS AND TRANSLATIONS: SOURCES AND LICENSES
+
+The files in this folder are data, separate from the app's code. They hold
+short texts about words of the app's dictionaries, shown after a match.
+
+English headwords include words from the UK Advanced Cryptics Dictionary.
+Copyright (c) J Ross Beresford 1993-1999. All Rights Reserved.
+Keep the accompanying assets/dictionary/NOTICE.txt for the full ESDB
+terms and Russian headword credits.
+
+==============================
+en_definitions.bin (English definitions)
+==============================
+
+Adapted from Open English WordNet 2026
+  https://en-word.net/  -  https://github.com/globalwordnet/english-wordnet
+  Copyright (c) 2019-present, The Open English WordNet Team.
+  Derived from Princeton WordNet. Licensed under the Creative Commons
+  Attribution 4.0 International License (CC BY 4.0), without warranties.
+  https://creativecommons.org/licenses/by/4.0/
+
+Changes: only definitions of words in the app's dictionary are kept, at most
+three per word; examples and other data were removed; senses labelled
+offensive or slang and texts refused by the app's content filter were removed.
+Selected common senses were reordered, and some ambiguous, demeaning or
+inappropriate senses were omitted.
+
+Princeton WordNet and Open English WordNet notice:
+
+This software and database is being provided to you, the LICENSEE, by
+the Open English Wordnet team under the Creative Commons Attribution 4.0
+International License (CC-BY 4.0).
+
+Open English Wordnet 2026 Copyright 2026 by the Open English Wordnet team.
+
+Permission to use, copy, modify and distribute this software and
+database and its documentation for any purpose and without fee or
+royalty is hereby granted, provided that you agree to comply with
+the following copyright notice and statements, including the disclaimer,
+and that the same appear on ALL copies of the software, database and
+documentation, including modifications that you make for internal
+use or for distribution.
+
+WordNet 3.1 Copyright 2011 by Princeton University.  All rights reserved.
+
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR
+IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-
+ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT
+INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR
+OTHER RIGHTS.
+
+The name of Princeton University or Princeton may not be used in
+advertising or publicity pertaining to distribution of the software
+and/or database.  Title to copyright in this software, database and
+any associated documentation shall at all times remain with
+Princeton University and LICENSEE agrees to preserve same.
+
+==============================
+en_translations.bin, ru_translations.bin (translations)
+ru_definitions.bin (short Russian meanings)
+==============================
+
+These three files are licensed under Creative Commons Attribution-ShareAlike
+4.0 International. You may copy, share and adapt them, including commercially,
+under the same license and with attribution.
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+Adapted from the WikDict English-Russian and Russian-English dictionaries
+  https://www.wikdict.com/page/download
+  https://download.wikdict.com/dictionaries/sqlite/2/en-ru.sqlite3
+  https://download.wikdict.com/dictionaries/sqlite/2/ru-en.sqlite3
+  Wiktionary contributors: https://en.wiktionary.org/ and https://ru.wiktionary.org/
+  DBnary: https://kaiko.getalp.org/about-dbnary/
+  "WikDict by Karl Bartel. Data from Wiktionary via DBnary licensed under the
+  Creative Commons Attribution-ShareAlike License."
+
+Changes: only words in the app's dictionaries are kept, with at most five
+translations and three meanings each; stress marks and wiki markup were
+removed; offensive senses and texts refused by the app's content filter were
+removed; the Russian meanings are the sense notes of the Russian-English
+dictionary.
+Some senses were omitted or reordered for clarity and suitability.
+No warranty is provided. Keep the credits, license links and change notices
+with redistributed data. Adaptations of these three files must remain
+available under CC BY-SA 4.0 or a compatible license. Do not impose further
+legal or technical restrictions on reuse.
